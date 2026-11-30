@@ -17,7 +17,7 @@
 
 **In short**
 
-- QA for 100+ government e-services (JFDA and MOA portals), with Playwright.
+- QA for 200+ government e-services (JFDA, MOA and MOSD portals), with Playwright.
 - Builds free, open-source tools, listed below.
 - Teaches AI and robotics to students aged 8 to 16.
 
