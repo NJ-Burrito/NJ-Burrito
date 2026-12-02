@@ -6,6 +6,13 @@
   <a href="https://nj-burrito.github.io/"><img src="assets/nj-intro-en.gif" width="380" alt="NJ intro: Tests. Teaches. Gives back. Delivers. Nothing ships half-done. Then the folded NJ mark and the name Nader Alzghoul"></a>
 </p>
 
+<p align="center">
+  <a href="https://nj-burrito.github.io/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/signature/nj-signature-dark.gif">
+    <img src="assets/signature/nj-signature-light.gif" alt="Nader Alzghoul's signature" width="360">
+  </picture></a>
+</p>
+
 <p align="center"><b>QA Automation Engineer in Amman, Jordan</b><br>A QA engineer who tests like a skeptic and teaches like a coach.</p>
 <p align="center" dir="rtl" lang="ar">نادر الزغول، مهندس أتمتة ضمان الجودة في عمّان، الأردن</p>
 <p align="center"><sub>Also known as NJ Burrito · NJBurrito · NJ</sub></p>
