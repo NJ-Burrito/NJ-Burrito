@@ -76,6 +76,7 @@
 ### Latest LinkedIn posts
 
 <!-- posts:start -->
+- [يوم أطلع تقاعد](https://www.linkedin.com/feed/update/urn:li:share:7541492107086213120/) · 2026-12-23
 - [Claude بعد ساعتين شغل](https://www.linkedin.com/feed/update/urn:li:share:7541133142154186752/) · 2026-12-22
 - [أنماط الموظفين في QA](https://www.linkedin.com/feed/update/urn:li:share:7540780408280371200/) · 2026-12-21
 - [جرّبت الـchecklist على 259 منشور](https://www.linkedin.com/feed/update/urn:li:share:7540754020982771712/) · 2026-12-21
@@ -85,7 +86,6 @@
 - [The error was caught. Then ignored.](https://www.linkedin.com/feed/update/urn:li:share:7538219489428033536/) · 2026-12-14
 - [حذفت الموظف، فهل خرج؟](https://www.linkedin.com/feed/update/urn:li:share:7537879052620066816/) · 2026-12-13
 - [اختبار يحتاج حسابين](https://www.linkedin.com/feed/update/urn:li:share:7536784351557242882/) · 2026-12-10
-- [My RAM cleaner is a toilet](https://www.linkedin.com/feed/update/urn:li:share:7536444596915073024/) · 2026-12-09
 <!-- posts:end -->
 
 <p align="center"><sub>Nothing ships half-done. · لا شيء يُسلَّم ناقصًا.</sub></p>
