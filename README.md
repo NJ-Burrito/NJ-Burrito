@@ -76,16 +76,16 @@
 ### Latest LinkedIn posts
 
 <!-- posts:start -->
-- [Self-healing locators: what heals, what it hides](https://www.linkedin.com/feed/update/urn:li:share:7533165566103162880/) · 2026-11-30
-- [Selenium and Playwright: the same flow twice](https://www.linkedin.com/feed/update/urn:li:share:7532417959336640512/) · 2026-11-28
-- [Severity vs priority with one example each](https://www.linkedin.com/feed/update/urn:li:share:7532063125639041024/) · 2026-11-27
-- [Cart persistence: what the test really checks](https://www.linkedin.com/feed/update/urn:li:share:7531696955526402049/) · 2026-11-26
-- [NJ-Whip: 15 whips, each with its own crack](https://www.linkedin.com/feed/update/urn:li:share:7530991033845940224/) · 2026-11-24
-- [One portfolio, English and Arabic](https://www.linkedin.com/feed/update/urn:li:share:7530674819093241856/) · 2026-11-23
-- [Story-Wrap: the tool for Arabic story reels](https://www.linkedin.com/feed/update/urn:li:share:7530301896767524864/) · 2026-11-22
-- [A motion rule your CSS can fail](https://www.linkedin.com/feed/update/urn:li:share:7529926537270173696/) · 2026-11-21
-- [Not only an SRS: 17 document types, one start page](https://www.linkedin.com/feed/update/urn:li:share:7529526540829851649/) · 2026-11-20
-- [Let your coding agent read the bug report](https://www.linkedin.com/feed/update/urn:li:share:7528805402877247488/) · 2026-11-18
+- [أنماط الموظفين في QA](https://www.linkedin.com/feed/update/urn:li:share:7540780408280371200/) · 2026-12-21
+- [أنماط الموظفين في QA](https://www.linkedin.com/feed/update/urn:li:share:7540777927076990976/) · 2026-12-21
+- [جرّبت الـchecklist على 259 منشور](https://www.linkedin.com/feed/update/urn:li:share:7540754020982771712/) · 2026-12-21
+- [Locator strategy in one ladder](https://www.linkedin.com/feed/update/urn:li:share:7524109462744408066/) · 2026-11-05
+- [Playwright Test Agents: Planner, Generator, Healer](https://www.linkedin.com/feed/update/urn:li:share:7523743481417334784/) · 2026-11-04
+- [خريطة طريق مهندس الاختبار الآلي](https://www.linkedin.com/feed/update/urn:li:share:7523369586197557248/) · 2026-11-03
+- [QA for 100+ government e-services](https://www.linkedin.com/feed/update/urn:li:share:7523029954448617472/) · 2026-11-02
+- [Sport for peace: eight sessions](https://www.linkedin.com/feed/update/urn:li:share:7522701598352056320/) · 2026-11-01
+- [How an AI agent drives a real browser](https://www.linkedin.com/feed/update/urn:li:share:7521957783597060097/) · 2026-10-30
+- [Same SRS, written twice?](https://www.linkedin.com/feed/update/urn:li:share:7521569098003058689/) · 2026-10-29
 <!-- posts:end -->
 
 <p align="center"><sub>Nothing ships half-done. · لا شيء يُسلَّم ناقصًا.</sub></p>
