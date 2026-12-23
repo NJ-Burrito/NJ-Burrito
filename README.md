@@ -76,16 +76,16 @@
 ### Latest LinkedIn posts
 
 <!-- posts:start -->
+- [Claude بعد ساعتين شغل](https://www.linkedin.com/feed/update/urn:li:share:7541133142154186752/) · 2026-12-22
 - [أنماط الموظفين في QA](https://www.linkedin.com/feed/update/urn:li:share:7540780408280371200/) · 2026-12-21
-- [أنماط الموظفين في QA](https://www.linkedin.com/feed/update/urn:li:share:7540777927076990976/) · 2026-12-21
 - [جرّبت الـchecklist على 259 منشور](https://www.linkedin.com/feed/update/urn:li:share:7540754020982771712/) · 2026-12-21
-- [Locator strategy in one ladder](https://www.linkedin.com/feed/update/urn:li:share:7524109462744408066/) · 2026-11-05
-- [Playwright Test Agents: Planner, Generator, Healer](https://www.linkedin.com/feed/update/urn:li:share:7523743481417334784/) · 2026-11-04
-- [خريطة طريق مهندس الاختبار الآلي](https://www.linkedin.com/feed/update/urn:li:share:7523369586197557248/) · 2026-11-03
-- [QA for 100+ government e-services](https://www.linkedin.com/feed/update/urn:li:share:7523029954448617472/) · 2026-11-02
-- [Sport for peace: eight sessions](https://www.linkedin.com/feed/update/urn:li:share:7522701598352056320/) · 2026-11-01
-- [How an AI agent drives a real browser](https://www.linkedin.com/feed/update/urn:li:share:7521957783597060097/) · 2026-10-30
-- [Same SRS, written twice?](https://www.linkedin.com/feed/update/urn:li:share:7521569098003058689/) · 2026-10-29
+- [Works on my machine](https://www.linkedin.com/feed/update/urn:li:share:7540661124984127489/) · 2026-12-21
+- [A bug report can leak data](https://www.linkedin.com/feed/update/urn:li:share:7538985077813231616/) · 2026-12-16
+- [Shuffle your tests today](https://www.linkedin.com/feed/update/urn:li:share:7538615254222770176/) · 2026-12-15
+- [The error was caught. Then ignored.](https://www.linkedin.com/feed/update/urn:li:share:7538219489428033536/) · 2026-12-14
+- [حذفت الموظف، فهل خرج؟](https://www.linkedin.com/feed/update/urn:li:share:7537879052620066816/) · 2026-12-13
+- [اختبار يحتاج حسابين](https://www.linkedin.com/feed/update/urn:li:share:7536784351557242882/) · 2026-12-10
+- [My RAM cleaner is a toilet](https://www.linkedin.com/feed/update/urn:li:share:7536444596915073024/) · 2026-12-09
 <!-- posts:end -->
 
 <p align="center"><sub>Nothing ships half-done. · لا شيء يُسلَّم ناقصًا.</sub></p>
