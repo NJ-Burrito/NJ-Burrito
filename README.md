@@ -30,8 +30,9 @@
 
 | Tool | What it does | بالعربية | Links |
 |---|---|---|---|
-| **QA-Wrap** | Browser extension: records a test session, links every failure to the action that caused it, and writes the bug report. On Firefox, Edge and GitHub | <span dir="rtl" lang="ar">إضافة متصفح تسجّل جلسة الاختبار وتربط كل خطأ بالنقرة التي سبّبته وتكتب تقرير الخلل</span> | [Site](https://nj-burrito.github.io/QA-Wrap/) · [Code](https://github.com/NJ-Burrito/QA-Wrap) |
 | **NJ-Kit** | One small kit for Claude Code: 64 skills for eleven kinds of work, from planning to films | <span dir="rtl" lang="ar">عدّة صغيرة لبرنامج Claude Code: 64 مهارة لأحد عشر نوعًا من العمل</span> | [Site](https://nj-burrito.github.io/NJ-Kit/) · [Code](https://github.com/NJ-Burrito/NJ-Kit) |
+| **NJ-QA** | A Windows app for Claude Code: a crew of 14 checks what was called fixed, pictures the proof, and leaves the decision to you | <span dir="rtl" lang="ar">تطبيق ويندوز يعمل مع Claude Code: فريق من 14 يفحص ما قيل إنه أُصلح، ويصوّر الدليل، ويترك القرار لك</span> | [Site](https://nj-burrito.github.io/NJ-QA/) · [Code](https://github.com/NJ-Burrito/NJ-QA) |
+| **QA-Wrap** | Browser extension: records a test session, links every failure to the action that caused it, and writes the bug report. On Firefox, Edge and GitHub | <span dir="rtl" lang="ar">إضافة متصفح تسجّل جلسة الاختبار وتربط كل خطأ بالنقرة التي سبّبته وتكتب تقرير الخلل</span> | [Site](https://nj-burrito.github.io/QA-Wrap/) · [Code](https://github.com/NJ-Burrito/QA-Wrap) |
 | **Profile-Wrap** | Plans, writes and checks LinkedIn posts; posts only through LinkedIn's official API after you tap Allow | <span dir="rtl" lang="ar">يخطّط منشورات LinkedIn ويكتبها ويفحصها، ولا ينشر إلا بعد موافقتك</span> | [Site](https://nj-burrito.github.io/Profile-Wrap/) · [Code](https://github.com/NJ-Burrito/Profile-Wrap) |
 | **Business-Wrap** | Bilingual (Arabic + English) requirements documents from evidence, edited on the page that prints, exported to PDF and DOCX. Claude Code plugin + MCP server | <span dir="rtl" lang="ar">وثائق متطلبات ثنائية اللغة (عربي وإنجليزي) من الأدلة، تُصدَّر إلى PDF وDOCX</span> | [Site](https://nj-burrito.github.io/Business-Wrap/) · [Code](https://github.com/NJ-Burrito/Business-Wrap) |
 | **NJ-Whip** | An on-screen whip for Claude Code on Windows: swing it with the mouse and it cracks and types a short message that steers how Claude works. 15 whips, one exe of about 8 MB | <span dir="rtl" lang="ar">سوط على الشاشة لـ Claude Code على ويندوز: تلوّح به فيفرقع ويكتب رسالة توجّه عمل Claude</span> | [Site](https://nj-burrito.github.io/NJ-Whip/) · [Code](https://github.com/NJ-Burrito/NJ-Whip) |
@@ -41,8 +42,6 @@
 | **NJ-Camera** | Webcam effects for Windows: 253 hats, glasses, rooms and looks, several at once, for calls, streams and recordings. Written in Rust | <span dir="rtl" lang="ar">مؤثرات كاميرا الويب على ويندوز: 253 قبعة ونظارة وغرفة ومظهرًا، عدة منها معًا، للمكالمات والبث والتسجيل</span> | [Site](https://nj-burrito.github.io/NJ-Camera/) · [Code](https://github.com/NJ-Burrito/NJ-Camera) |
 | **NJ-Font** | Four free font families for Arabic and Latin (Sans, Serif Text, Serif Display, Mono) with italics and variable fonts, built from open fonts | <span dir="rtl" lang="ar">أربع عائلات خطوط مجانية للعربية واللاتينية مع أنماط مائلة وخطوط متغيّرة، مبنية من خطوط مفتوحة</span> | [Site](https://nj-burrito.github.io/NJ-Font/) · [Code](https://github.com/NJ-Burrito/NJ-Font) |
 | **Story-Wrap** | Claude Code toolkit for automated Arabic interactive animated story reels: script, voice, sound, compose, publish | <span dir="rtl" lang="ar">أدوات لـ Claude Code لصنع مقاطع قصص عربية تفاعلية متحركة آليًا</span> | [Site](https://nj-burrito.github.io/story-wrap/) · [Code](https://github.com/NJ-Burrito/Story-Wrap) |
-| **Playwright TS Showcase** | Playwright + TypeScript test project: Page Object Model, fixtures and CI | <span dir="rtl" lang="ar">مشروع اختبارات Playwright بلغة TypeScript بنمط Page Object</span> | [Code](https://github.com/NJ-Burrito/playwright-ts-showcase) |
-| **Shalwa Automation Project** | Java, Selenium WebDriver, Maven and JUnit framework (Page Object Model) for SauceDemo | <span dir="rtl" lang="ar">إطار أتمتة اختبارات بلغة Java وSelenium لموقع SauceDemo</span> | [Code](https://github.com/NJ-Burrito/Shalwa-Automation-Project-SAP-) |
 
 **Toolbox:** Playwright · Selenium · Cypress · Appium · Postman · REST Assured · JMeter · Java · Python · SQL · GitHub Actions · Azure DevOps
 
@@ -53,7 +52,6 @@
 - QA Automation Engineer at TaqneenSoft in Amman since August 2026.
 - JFDA portal: Playwright end-to-end tests and a staged automation suite shared with the developers.
 - MOA portal: manual testing, defect reports and Playwright automation.
-- [Shalwa Automation Project](https://github.com/NJ-Burrito/Shalwa-Automation-Project-SAP-): a Java, Selenium, Maven and JUnit framework with 6 page objects.
 - ISTQB CTFL. ISTQB Advanced Test Automation Engineering (CT-TAE) and ISTQB AI Testing (CT-AI) expected 2027.
 
 ### <img alt="Teacher" src="https://img.shields.io/badge/Teacher-Teaches.-34473B?style=for-the-badge&labelColor=16171B">
@@ -69,7 +67,7 @@
 
 ### <img alt="Professional" src="https://img.shields.io/badge/Professional-Delivers.-5A1E26?style=for-the-badge&labelColor=16171B">
 
-- QA-Wrap, NJ-Kit, Profile-Wrap, Business-Wrap, NJ-Whip, NJ-Flush, NJ-Sort, NJ-Wallpaper, NJ-Camera, NJ-Font and Story-Wrap: eleven free, open-source tools, listed at the top.
+- NJ-Kit, NJ-QA, QA-Wrap, Profile-Wrap, Business-Wrap, NJ-Whip, NJ-Flush, NJ-Sort, NJ-Wallpaper, NJ-Camera, NJ-Font and Story-Wrap: twelve free, open-source tools, listed at the top.
 - SRS documents built from portal evidence, and bilingual Arabic and English user, staff and training manuals for the JFDA portal.
 - Diploma in AI and Robotics Engineering, Al-Balqa Applied University. Advanced Data Analytics, Correlation One, 250 hours.
 
