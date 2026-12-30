@@ -79,6 +79,7 @@
 ### Latest LinkedIn posts
 
 <!-- posts:start -->
+- [انكسرت لحالها، ما حدا لمسها](https://www.linkedin.com/feed/update/urn:li:share:7543958545491464193/) · 2026-12-30
 - [حكالي تم](https://www.linkedin.com/feed/update/urn:li:share:7543688565323485185/) · 2026-12-29
 - [فتحت العلبة، ما لقيت بسكوت](https://www.linkedin.com/feed/update/urn:li:share:7543197872658231296/) · 2026-12-28
 - [مليونين رصيد.. واحد واحد](https://www.linkedin.com/feed/update/urn:li:share:7542960009027166208/) · 2026-12-27
@@ -88,7 +89,6 @@
 - [أنماط الموظفين في QA](https://www.linkedin.com/feed/update/urn:li:share:7540780408280371200/) · 2026-12-21
 - [جرّبت الـchecklist على 259 منشور](https://www.linkedin.com/feed/update/urn:li:share:7540754020982771712/) · 2026-12-21
 - [Works on my machine](https://www.linkedin.com/feed/update/urn:li:share:7540661124984127489/) · 2026-12-21
-- [A bug report can leak data](https://www.linkedin.com/feed/update/urn:li:share:7538985077813231616/) · 2026-12-16
 <!-- posts:end -->
 
 <p align="center"><sub>Nothing ships half-done. · لا شيء يُسلَّم ناقصًا.</sub></p>
